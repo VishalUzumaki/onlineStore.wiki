@@ -10,6 +10,6 @@ Libraries Used:
 
 [Material UI](https://material-ui.com/)
 
-Home Page:
+Home Page: ![https://github.com/VishalUzumaki/onlineStore/blob/main/onlinestore/Homepage.PNG](Home Page)
 
-Store:
+Store: ![https://github.com/VishalUzumaki/onlineStore/blob/main/onlinestore/Storepage.PNG](Store)
