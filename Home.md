@@ -13,3 +13,5 @@ Libraries Used:
 Home Page: ![Home](https://github.com/VishalUzumaki/onlineStore/blob/main/onlinestore/Homepage.PNG)
 
 Store: ![Store](https://github.com/VishalUzumaki/onlineStore/blob/main/onlinestore/Storepage.PNG)
+
+Cart: ![Cart](https://github.com/VishalUzumaki/onlineStore/blob/main/onlinestore/CartPage.PNG)
